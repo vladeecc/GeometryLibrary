@@ -22,4 +22,5 @@ public class Triangle implements Shape {
     public double getPerimeter() {
         return sideA + sideB + sideC;
     }
+
 }

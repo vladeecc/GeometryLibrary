@@ -3,11 +3,14 @@ package org.example;
 public class Circle implements Shape {
 
     private double radius;
-    private double diameter;
+
 
     public Circle(double radius) {
         this.radius = radius;
-        this.diameter = diameter;
+    }
+
+    public double getDiameter() {
+        return radius * 2;
     }
 
 
